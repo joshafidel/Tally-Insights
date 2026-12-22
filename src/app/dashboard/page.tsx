@@ -253,7 +253,7 @@ export default async function DashboardPage() {
             <div className="text-xs font-semibold uppercase tracking-wide text-muted">
               Monthly active respondent mix
             </div>
-            <div className="mt-1 flex items-baseline gap-5">
+            <div className="mt-1 flex flex-wrap items-baseline gap-x-5 gap-y-1">
               {mix.map((m) => (
                 <span key={m.party} className="text-lg font-semibold tabular-nums" style={{ color: m.color }}>
                   {m.label} {m.pct}%
@@ -261,7 +261,7 @@ export default async function DashboardPage() {
               ))}
             </div>
             <div
-              className="mt-2 flex h-2.5 w-full min-w-72 overflow-hidden rounded-full bg-brand-100"
+              className="mt-2 flex h-2.5 w-full max-w-full overflow-hidden rounded-full bg-brand-100 sm:min-w-72"
               title="Share of this month's active respondents by party; the gray remainder did not state a party"
             >
               {mix.map((m) => (
